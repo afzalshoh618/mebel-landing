@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOODLAND | Premium Sifatli Mebellar Do'koni</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="WOODLAND - uyingiz uchun zamonaviy, sifatli va qulay mebellar do'koni. Divan, stol, shkaf va yotoqxona mebellari eng yaxshi narxlarda va kafolat bilan.">
+    <meta name="keywords" content="mebel, divan, stol, shkaf, yotoqxona mebeli, wood, mebel do'koni, toshkent mebel">
+    <meta name="author" content="WOODLAND">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span>WOOD</span>LAND
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active" id="link-home">Bosh sahifa</a></li>
+                <li class="nav-item"><a href="#categories" class="nav-link" id="link-categories">Kategoriyalar</a></li>
+                <li class="nav-item"><a href="#why-us" class="nav-link" id="link-why-us">Nega biz</a></li>
+                <li class="nav-item"><a href="#products" class="nav-link" id="link-products">Mahsulotlar</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link" id="link-testimonials">Sharhlar</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link" id="link-contact">Aloqa</a></li>
+            </ul>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menyu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section (Bosh qism) -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="hero-shape-1"></div>
+            <div class="hero-shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content reveal reveal-right">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-star"></i> Yangi to'plam endi sotuvda
+                </div>
+                <h1 class="hero-title">Uyingizni<br><span>bezaymiz</span></h1>
+                <p class="hero-description">WOODLAND mebellari bilan uyingizda shinamlik va hashamat muhitini yarating. Yuqori sifatli yog'och va zamonaviy dizayn uyg'unligi.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn btn-primary" id="hero-btn-catalog">Katalogni ko'rish</a>
+                    <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Maslahat olish</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Mijozlarimiz</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Yillik tajriba</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Tabiiy yog'och</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper reveal reveal-left">
+                <div class="hero-img-box">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Zamonaviy mebel bilan bezatilgan mehmonxona" id="hero-main-img">
+                </div>
+                <div class="hero-image-decoration-1">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=300&q=80" alt="Yog'och stul dekoratsiyasi" id="hero-inset-img">
+                </div>
+                <div class="hero-image-decoration-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Categories Section (Kategoriyalar) -->
+    <section class="section-padding" id="categories">
+        <div class="container">
+            <div class="section-header reveal reveal-up">
+                <span class="section-subtitle">Katalog</span>
+                <h2 class="section-title">Kategoriyalar bo'yicha saralash</h2>
+            </div>
+            
+            <div class="categories-grid reveal-stagger">
+                <!-- Divan -->
+                <div class="category-card" data-category="divan">
+                    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80" alt="Yumshoq divanlar" class="category-img">
+                    <div class="category-overlay">
+                        <h3 class="category-title">Divanlar</h3>
+                        <span class="category-count">120+ model</span>
+                    </div>
+                    <div class="category-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+                
+                <!-- Stol -->
+                <div class="category-card" data-category="stol">
+                    <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=600&q=80" alt="Yog'och stollar va stullar" class="category-img">
+                    <div class="category-overlay">
+                        <h3 class="category-title">Stollar</h3>
+                        <span class="category-count">85+ model</span>
+                    </div>
+                    <div class="category-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+                
+                <!-- Shkaf -->
+                <div class="category-card" data-category="shkaf">
+                    <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Zamonaviy shkaflar" class="category-img">
+                    <div class="category-overlay">
+                        <h3 class="category-title">Shkaflar</h3>
+                        <span class="category-count">60+ model</span>
+                    </div>
+                    <div class="category-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+                
+                <!-- Yotoqxona -->
+                <div class="category-card" data-category="yotoqxona">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Shinam yotoqxona mebellari" class="category-img">
+                    <div class="category-overlay">
+                        <h3 class="category-title">Yotoqxona</h3>
+                        <span class="category-count">45+ to'plam</span>
+                    </div>
+                    <div class="category-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Why Us Section (Nega biz) -->
+    <section class="why-us section-padding" id="why-us">
+        <div class="container">
+            <div class="section-header reveal reveal-up">
+                <span class="section-subtitle">Afzalliklarimiz</span>
+                <h2 class="section-title">Nega aynan WOODLAND?</h2>
+            </div>
+            
+            <div class="why-us-grid reveal-stagger">
+                <!-- Sifat -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg>
+                    </div>
+                    <h3 class="why-title">Oliy Sifat</h3>
+                    <p class="why-description">Biz faqatgina tabiiy eman, yong'oq va qora qarag'ay kabi premium yog'och turlaridan hamda mustahkam matolardan foydalanamiz.</p>
+                </div>
+                
+                <!-- Kafolat -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM10 17L5 12L6.41 10.59L10 14.17L17.59 6.58L19 8L10 17Z" />
+                        </svg>
+                    </div>
+                    <h3 class="why-title">Rasmiy Kafolat</h3>
+                    <p class="why-description">Har bir mebel mahsulotimizga 3 yildan 5 yilgacha rasmiy kafolat shartnomasini taqdim etamiz. Sifatga 100% ishonamiz.</p>
+                </div>
+                
+                <!-- Yetkazib berish -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 8H17V4H3C1.89 4 1 4.89 1 6V17H3C3 18.66 4.34 20 6 20C7.66 20 9 18.66 9 17H15C15 18.66 16.34 20 18 20C19.66 20 21 18.66 21 17H23V12L20 8ZM6 18.5C5.17 18.5 4.5 17.83 4.5 17C4.5 16.17 5.17 15.5 6 15.5C6.83 15.5 7.5 16.17 7.5 17C7.5 17.83 6.83 18.5 6 18.5ZM18 18.5C17.17 18.5 16.5 17.83 16.5 17C16.5 16.17 17.17 15.5 18 15.5C18.83 15.5 19.5 16.17 19.5 17C19.5 17.83 18.83 18.5 18 18.5ZM17 12V9.5H19.5L21.46 12H17Z" />
+                        </svg>
+                    </div>
+                    <h3 class="why-title">Tezkor Yetkazib Berish</h3>
+                    <p class="why-description">Toshkent shahar ichida yetkazib berish va professional o'rnatib berish xizmati mutlaqo bepul va tezkor tarzda amalga oshiriladi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Popular Products Section (Ommabop mahsulotlar) -->
+    <section class="section-padding" id="products">
+        <div class="container">
+            <div class="section-header reveal reveal-up">
+                <span class="section-subtitle">Do'konimiz</span>
+                <h2 class="section-title">Ommabop Mahsulotlar</h2>
+            </div>
+            
+            <!-- Products Filter Tabs -->
+            <div class="products-filter reveal reveal-up">
+                <button class="filter-btn active" data-filter="all" id="filter-all">Barchasi</button>
+                <button class="filter-btn" data-filter="divan" id="filter-divan">Divanlar</button>
+                <button class="filter-btn" data-filter="stol" id="filter-stol">Stollar</button>
+                <button class="filter-btn" data-filter="shkaf" id="filter-shkaf">Shkaflar</button>
+                <button class="filter-btn" data-filter="yotoqxona" id="filter-yotoqxona">Yotoqxona</button>
+            </div>
+            
+            <div class="products-grid reveal-stagger">
+                <!-- Product 1 -->
+                <div class="product-card" data-item="stol">
+                    <div class="product-img-box">
+                        <span class="product-badge">Top</span>
+                        <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=600&q=80" alt="Klassik Eman Stoli" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Klassik Eman Stoli" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Stollar</span>
+                        <h3 class="product-name">Klassik Eman Stoli</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">2 900 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Klassik Eman Stoli">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-item="divan">
+                    <div class="product-img-box">
+                        <span class="product-badge">Yangi</span>
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Premium Krem Divan" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Premium Krem Divan" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Divanlar</span>
+                        <h3 class="product-name">Premium Krem Divan</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">5 400 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Premium Krem Divan">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-item="yotoqxona">
+                    <div class="product-img-box">
+                        <span class="product-badge">Kafolatli</span>
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Elegant Yotoqxona To'plami" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Elegant Yotoqxona To'plami" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Yotoqxona</span>
+                        <h3 class="product-name">Elegant Yotoqxona To'plami</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">8 900 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Elegant Yotoqxona To'plami">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-item="shkaf">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Minimalist Shkaf" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Minimalist Shkaf" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Shkaflar</span>
+                        <h3 class="product-name">Minimalist Shkaf</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(4.2)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">3 800 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Minimalist Shkaf">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card" data-item="divan">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=600&q=80" alt="Yumshoq Kreslo" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Yumshoq Kreslo" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Divanlar / Kreslolar</span>
+                        <h3 class="product-name">Yumshoq Kreslo</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">1 200 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Yumshoq Kreslo">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card" data-item="stol">
+                    <div class="product-img-box">
+                        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=600&q=80" alt="Zamonaviy Yozuv Stoli" class="product-img">
+                        <div class="product-actions-overlay">
+                            <button class="product-action-btn order-trigger" data-product="Zamonaviy Yozuv Stoli" aria-label="Sotib olish"><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button class="product-action-btn" aria-label="Yoqtirish"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Stollar</span>
+                        <h3 class="product-name">Zamonaviy Yozuv Stoli</h3>
+                        <div class="product-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">1 500 000 so'm</span>
+                            <button class="product-buy-btn order-trigger" data-product="Zamonaviy Yozuv Stoli">Sotib olish</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Testimonials Section (Mijozlar fikri) -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal reveal-up">
+                <span class="section-subtitle">Mijozlar fikri</span>
+                <h2 class="section-title">Mijozlarimiz biz haqimizda</h2>
+            </div>
+            
+            <div class="testimonials-slider-container reveal reveal-up">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <span class="quote-icon">“</span>
+                        <p class="testimonial-text">Divan buyurtma qilgandim, juda sifatli va uzoq kutmadim. Krem va jigarrang tonlar mehmonxonamizga ajoyib mos tushdi! Tavsiya qilaman.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Sardor Karimov" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Sardor Karimov</h4>
+                                <span class="author-role">Toshkent, Tadbirkor</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <span class="quote-icon">“</span>
+                        <p class="testimonial-text">Mebel do'konidan yotoqxona mebelini sotib oldik. Sifatiga gap bo'lishi mumkin emas. 3 yillik kafolat berishgani ishonchni yanada oshirdi. Juda xursandmiz.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Madina Ahrorova" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Madina Ahrorova</h4>
+                                <span class="author-role">Samarqand, Interyer dizayner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <span class="quote-icon">“</span>
+                        <p class="testimonial-text">Yetkazib berish va professional o'rnatish bepul va juda tez ekan. Stol va stollarni buyurtma qilgan edik, Toshkent bo'yicha bir kunda olib kelib o'rnatib berishdi.</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Jaloliddin Tursunov" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Jaloliddin Tursunov</h4>
+                                <span class="author-role">Toshkent, Dasturchi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn" id="slider-prev" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="slider-btn" id="slider-next" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact Section (Aloqa) -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact info panel -->
+                <div class="contact-info-panel reveal reveal-right">
+                    <div class="contact-info-header">
+                        <span class="section-subtitle">Biz bilan aloqa</span>
+                        <h3 class="section-title">Buyurtma bering yoki biz bilan bog'laning</h3>
+                        <p>Savollaringiz bormi? Telefon qiling yoki xabar qoldiring. Mutaxassislarimiz sizga mebel tanlashda yordam berishadi.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <!-- Phone -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-item-details">
+                                <h4>Telefon raqamlarimiz</h4>
+                                <p><a href="tel:+998712004040">+998 71 200 40 40</a></p>
+                                <p><a href="tel:+998901234567">+998 90 123 45 67</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Address -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-item-details">
+                                <h4>Manzilimiz</h4>
+                                <p>Toshkent shahri, Chilonzor tumani, Lutfiy ko'chasi, 24-uy</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Work time -->
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="contact-item-details">
+                                <h4>Ish vaqti</h4>
+                                <p>Har kuni: 09:00 - 20:00 (dam olish kunlarisiz)</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-socials">
+                        <a href="#" class="social-circle" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-circle" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" class="social-circle" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Contact Form Panel -->
+                <div class="contact-form-panel reveal reveal-left">
+                    <form id="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Ismingiz</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Sardor" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone" class="form-label">Telefoningiz</label>
+                                <input type="tel" id="form-phone" class="form-input" placeholder="+998 (90) 123-45-67" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-product" class="form-label">Qiziqayotgan mebelingiz</label>
+                            <select id="form-product" class="form-select">
+                                <option value="Katalog bo'yicha maslahat">Katalog bo'yicha maslahat</option>
+                                <option value="Klassik Eman Stoli">Klassik Eman Stoli - 2 900 000 so'm</option>
+                                <option value="Premium Krem Divan">Premium Krem Divan - 5 400 000 so'm</option>
+                                <option value="Elegant Yotoqxona To'plami">Elegant Yotoqxona To'plami - 8 900 000 so'm</option>
+                                <option value="Minimalist Shkaf">Minimalist Shkaf - 3 800 000 so'm</option>
+                                <option value="Yumshoq Kreslo">Yumshoq Kreslo - 1 200 000 so'm</option>
+                                <option value="Zamonaviy Yozuv Stoli">Zamonaviy Yozuv Stoli - 1 500 000 so'm</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Xabaringiz (ixtiyoriy)</label>
+                            <textarea id="form-message" class="form-input" placeholder="Mebel o'lchamlari yoki dizayni bo'yicha o'z istaklaringizni yozishingiz mumkin..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="contact-btn-submit">Buyurtma berish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><span>WOOD</span>LAND</a>
+                    <p>Sifat va qulaylikni qadrlaydiganlar uchun eng yaxshi mebellar to'plami. Uyingiz uchun ideal yechimlar.</p>
+                    <p>&copy; 2026 WOODLAND. Barcha huquqlar himoyalangan.</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Sahifalar</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#home">Bosh sahifa</a></li>
+                        <li class="footer-link-item"><a href="#categories">Kategoriyalar</a></li>
+                        <li class="footer-link-item"><a href="#why-us">Nega biz</a></li>
+                        <li class="footer-link-item"><a href="#products">Mahsulotlar</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-heading">Yordam</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#testimonials">Mijozlar fikri</a></li>
+                        <li class="footer-link-item"><a href="#contact">Aloqa va manzillar</a></li>
+                        <li class="footer-link-item"><a href="#">Yetkazib berish shartlari</a></li>
+                        <li class="footer-link-item"><a href="#">Kafolat va qaytarish</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-subscribe">
+                    <h4 class="footer-heading">Yangiliklar</h4>
+                    <p>Yangi to'plamlar, aksiyalar va chegirmalar haqida birinchilardan bo'lib xabardor bo'ling.</p>
+                    <form class="subscribe-form" id="subscribe-form">
+                        <input type="email" class="subscribe-input" placeholder="Elektron pochtangiz" required>
+                        <button type="submit" class="subscribe-btn" aria-label="Obuna bo'lish"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Loyihalashtirildi: Premium Modern Web Design Studio</p>
+                <p>Foydalanish shartlari | Maxfiylik siyosati</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal Overlay -->
+    <div class="modal-overlay" id="order-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Yopish">&times;</button>
+            
+            <!-- Form State -->
+            <div id="modal-form-state">
+                <h3 class="modal-title">Buyurtma rasmiylashtirish</h3>
+                <p class="modal-subtitle" id="modal-product-subtitle">Tanlangan mahsulot: <strong id="selected-product-name">Klassik Eman Stoli</strong></p>
+                
+                <form id="modal-order-form">
+                    <input type="hidden" id="modal-hidden-product">
+                    
+                    <div class="form-group">
+                        <label for="modal-name" class="form-label">Ismingiz</label>
+                        <input type="text" id="modal-name" class="form-input" placeholder="Sardor" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="modal-phone" class="form-label">Telefon raqamingiz</label>
+                        <input type="tel" id="modal-phone" class="form-input" placeholder="+998 (90) 123-45-67" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="modal-notes" class="form-label">Qo'shimcha istaklar (ixtiyoriy)</label>
+                        <textarea id="modal-notes" class="form-input" placeholder="O'lchamlari, mato rangi yoki manzilingiz..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border: none; padding: 1.1rem;">Buyurtmani tasdiqlash</button>
+                </form>
+            </div>
+            
+            <!-- Success State -->
+            <div id="modal-success-state" class="modal-success">
+                <div class="modal-success-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3 class="modal-success-title">Rahmat!</h3>
+                <p class="modal-success-text">Sizning buyurtmangiz muvaffaqiyatli qabul qilindi. Tez orada menejerimiz siz bilan bog'lanadi.</p>
+                <button class="btn btn-primary" id="modal-success-close-btn" style="margin-top: 2rem;">Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
